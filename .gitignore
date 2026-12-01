@@ -1,1 +1,4 @@
 *.log
+
+/day2/gateway
+/day2/test-results.txt
