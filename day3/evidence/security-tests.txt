@@ -1,0 +1,17 @@
+PASS: Truncated FIXED field
+PASS: Integer overflow protection
+PASS: Offset outside buffer
+PASS: Invalid LLVAR prefix
+PASS: LLVAR exceeds maximum
+PASS: Truncated LLVAR value
+PASS: Invalid LLLVAR prefix
+PASS: LLLVAR exceeds maximum
+PASS: Invalid hexadecimal bitmap
+PASS: Missing secondary bitmap
+PASS: Truncated MTI
+PASS: Invalid MTI
+PASS: Unsupported Data Element
+PASS: Trailing bytes
+
+Security tests passed: 14/14
+Security tests failed: 0

@@ -1,0 +1,5 @@
+PASS fixed
+PASS llvar
+PASS lllvar
+PASS bitmap
+PASS message

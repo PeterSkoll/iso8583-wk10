@@ -2,3 +2,11 @@
 
 /day2/gateway
 /day2/test-results.txt
+
+# Week 10 Day 3 - CMake build artifacts
+day3/build/
+day3/build-*/
+day3/cmake-build-*/
+*:Zone.Identifier
+*.o
+*.a
