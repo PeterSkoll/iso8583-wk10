@@ -10,3 +10,7 @@ day3/cmake-build-*/
 *:Zone.Identifier
 *.o
 *.a
+
+# Week 10 Day 4 - Generated files
+/day4/project/build/
+/day4/**/__pycache__/
